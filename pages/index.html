@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>Team Profile Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      max-width: 880px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+    }
+
+    header {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+    }
+
+    .member-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .member-card {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 16px;
+      background: #fafafa;
+    }
+
+    .workflow {
+      background: #f6f8fa;
+      border-radius: 12px;
+      padding: 16px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Team Profile Site</h1>
+    <p>這是一個用來練習 Git/GitHub 團隊協作流程的教學專案。</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Team Members</h2>
+      <ul class="member-list">
+        <li class="member-card"><a href="../members/vincent.md">Vincent</a></li>
+        <li class="member-card"><a href="../members/jack.md">Jack</a></li>
+        <li class="member-card"><a href="../members/issac.md">Issac</a></li>
+        <li class="member-card"><a href="../members/amber.md">Amber</a></li>
+        <li class="member-card"><a href="../members/andrea.md">Andrea</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Git/GitHub Practice Workflow</h2>
+      <div class="workflow">
+        Issue → Branch → 修改 → Commit → Push → Pull Request → Review → Merge
+      </div>
+    </section>
+
+    <section>
+      <h2>Learning Goal</h2>
+      <p>
+        本專案的目標是讓學生理解 Git/GitHub 如何支援團隊專案開發，
+        並練習使用 IDE 與 AI Coding Agent 完成小型協作任務。
+      </p>
+    </section>
+  </main>
+</body>
+</html>
