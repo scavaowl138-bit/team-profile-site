@@ -2,7 +2,7 @@
 
 ## About Me
 
-我是 Vincent，我是一個軟體工程師。
+我是 Vincent，我是一個軟體工程師，專長 Python, TypeScript。
 
 範例：
 
