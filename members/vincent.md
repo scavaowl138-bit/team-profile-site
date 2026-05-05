@@ -2,7 +2,7 @@
 
 ## About Me
 
-我是 Vincent，我是一個軟體工程師，專長 Python, TypeScript。
+我是 Vincent，我是一個軟體工程師，專長 Python, TypeScript，擅長開發 AI agent。
 
 範例：
 
